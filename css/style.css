@@ -1,0 +1,43 @@
+body{
+    background-image: url(https://tse2.mm.bing.net/th/id/OIP.WlkpzCLMMAdSPlqhHhI4RQHaEa?rs=1&pid=ImgDetMain&o=7&rm=3);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    
+}
+
+div{
+
+    text-align: center;
+
+}
+
+h1, h2 {
+
+    color: white;
+    font-family: cursive;
+}
+
+.nombre{
+    font-size: 50px;
+    background-color: black;
+}
+
+.nombre:hover{
+    color:red
+}
+
+#mensaje{
+    font-size: 100px
+}
+
+.imagen_principal{
+
+    border-radius: 5%;
+    box-shadow: lem;
+}
+
+.imagen_principal:hover{
+    border-style: solid;
+    border-color: brown;
+}
